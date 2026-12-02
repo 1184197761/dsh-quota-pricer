@@ -1,0 +1,39 @@
+{
+  "_comment": "base = 该模型在【原价/高峰】时的 creditMultiplier（倍数口径，非美元）。rule 决定何时打折。实际写入 pricing.user.json 时统一乘 PRICE_SCALE 转成 per-token 美元量级，避免 estimated_cost_usd 出现天文数字。",
+  "entries": [
+    { "provider": "qoder", "model": "qmodel_latest", "base": 0.4, "rule": "flat", "label": "Qwen4-Max" },
+    { "provider": "qoder", "model": "qmodel_38max", "base": 0.5, "rule": "flat", "label": "Qwen3.8-Max" },
+    { "provider": "qoder", "model": "qfmodel", "base": 0.1, "rule": "flat", "label": "Qwen3.8-Flash" },
+    { "provider": "qoder", "model": "dmodel", "base": 0.5, "rule": "flat", "label": "DeepSeek-V4-Pro" },
+    { "provider": "qoder", "model": "dfmodel", "base": 0.1, "rule": "flat", "label": "DeepSeek-Flash" },
+    { "provider": "qoder", "model": "gmodel_latest", "base": 0.8, "rule": "flat", "label": "GLM-5.4" },
+    { "provider": "qoder", "model": "gmodel", "base": 0.8, "rule": "flat", "label": "GLM-5.3" },
+    { "provider": "qoder", "model": "gfmodel", "base": 0.1, "rule": "flat", "label": "GLM-5.3-Flash" },
+    { "provider": "qoder", "model": "kmodel_latest", "base": 1, "rule": "flat", "label": "Kimi-K3.1-Pro" },
+    { "provider": "qoder", "model": "kmodel", "base": 0.8, "rule": "flat", "label": "Kimi-K2.8-Preview" },
+    { "provider": "qoder", "model": "jmodel", "base": 0.3, "rule": "flat", "label": "Step-5-Preview" },
+    { "provider": "qoder", "model": "mmodel", "base": 0.1, "rule": "flat", "label": "MiniMax-M3.1-Flash" },
+
+    { "provider": "workbuddy", "model": "hy4flash-free", "base": 0, "rule": "flat", "label": "Hy4 Flash (free)" },
+    { "provider": "workbuddy", "model": "deepseek-v4.1-flash", "base": 0.11, "rule": "workbuddy-ds-peak", "label": "DeepSeek V4.1 Flash" },
+    { "provider": "workbuddy", "model": "deepseek-v4-pro", "base": 0.51, "rule": "workbuddy-ds-peak", "label": "DeepSeek V4 Pro" },
+    { "provider": "workbuddy", "model": "deepseek-v4-flash", "base": 0.17, "rule": "workbuddy-ds-peak", "label": "DeepSeek V4 Flash" },
+    { "provider": "workbuddy", "model": "hy4std", "base": 0.29, "rule": "flat", "label": "Hy4 Std" },
+    { "provider": "workbuddy", "model": "hy4flash", "base": 0.03, "rule": "flat", "label": "Hy4 Flash" },
+    { "provider": "workbuddy", "model": "glm-5.4", "base": 0.69, "rule": "flat", "label": "GLM-5.4" },
+    { "provider": "workbuddy", "model": "glm-5.3", "base": 0.69, "rule": "flat", "label": "GLM-5.3" },
+    { "provider": "workbuddy", "model": "glm-5.3-flash", "base": 0.08, "rule": "flat", "label": "GLM-5.3-Flash" },
+    { "provider": "workbuddy", "model": "glm-5.2", "base": 0.79, "rule": "flat", "label": "GLM-5.2" },
+    { "provider": "workbuddy", "model": "space-bunny", "base": 0.08, "rule": "flat", "label": "Space Bunny" },
+    { "provider": "workbuddy", "model": "minimax-m3.1-flash", "base": 0.08, "rule": "flat", "label": "MiniMax M3.1 Flash" },
+    { "provider": "workbuddy", "model": "kimi-k3.1-pro", "base": 0.97, "rule": "flat", "label": "Kimi K3.1 Pro" },
+    { "provider": "workbuddy", "model": "kimi-k3-1", "base": 1.62, "rule": "flat", "label": "Kimi K3.1" },
+    { "provider": "workbuddy", "model": "kimi-k2.8-preview", "base": 0.77, "rule": "flat", "label": "Kimi K2.8 Preview" },
+    { "provider": "workbuddy", "model": "step-5-preview", "base": 0.33, "rule": "flat", "label": "Step 5 Preview" },
+    { "provider": "workbuddy", "model": "mimo-v2.6-pro", "base": 0.13, "rule": "flat", "label": "MiMo V2.6 Pro" },
+
+    { "provider": "trae", "model": "deepseek-v4.1-flash", "base": 0.12, "rule": "trae-offpeak", "label": "DeepSeek V4.1 Flash" },
+    { "provider": "trae", "model": "Doubao-Seed-2.1-Turbo", "base": 0.4, "rule": "trae-offpeak", "label": "Doubao Seed 2.1 Turbo" },
+    { "provider": "trae", "model": "Doubao-Seed-Code", "base": 0.12, "rule": "trae-offpeak", "label": "Doubao Seed Code" }
+  ]
+}

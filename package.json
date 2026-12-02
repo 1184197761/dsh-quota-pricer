@@ -1,0 +1,34 @@
+{
+  "name": "dsh-quota-pricer",
+  "version": "0.1.0",
+  "description": "Write the currently-effective price of each model into a pricing registry as a pure offline function of wall-clock time, so cost-aware routing can see promotional windows instead of a static price table.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "base-prices.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "pricing",
+    "cost",
+    "routing",
+    "off-peak"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  }
+}
